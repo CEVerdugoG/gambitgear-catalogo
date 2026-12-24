@@ -1,0 +1,345 @@
+{
+  "config": {
+    "storeName": "GAMBIT GEAR TECHNOLOGY",
+    "storeSubtitle": "Videojuegos, Periféricos Gamer & Tecnología Original",
+    "whatsappNumber": "573142880570",
+    "whatsappDisplay": "314 288 0570",
+    "instagramHandle": "@gambitgearcol",
+    "instagramUrl": "https://instagram.com/gambitgearcol",
+    "shippingTagline": "Envíos a toda Colombia • Pago Contra Entrega",
+    "paymentsTagline": "Recibimos todos los medios de pago",
+    "updatedAt": "2026-12-24T01:24:48.128Z"
+  },
+  "products": [
+    {
+      "id": "CAT-001",
+      "nombre": "Resident Evil Requiem",
+      "precio": 175000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/resident-evil-requiem.jpg",
+      "destacado": true,
+      "etiqueta": "Estreno",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-002",
+      "nombre": "Pragmata",
+      "precio": 175000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/pragmata.jpg",
+      "destacado": true,
+      "etiqueta": "Estreno",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-003",
+      "nombre": "Cyberpunk 2077 Ultimate Edition",
+      "precio": 170000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/cyberpunk-2077.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Incluye expansión Phantom Liberty • Físico PS5"
+    },
+    {
+      "id": "CAT-004",
+      "nombre": "Code Vein II",
+      "precio": 160000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/codevein-ii.jpg",
+      "destacado": true,
+      "etiqueta": "Estreno",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-005",
+      "nombre": "Marvel Tokon: Fighting Souls",
+      "precio": 150000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/marvel-tokon-fighting-souls.jpg",
+      "destacado": true,
+      "etiqueta": "Estreno",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-006",
+      "nombre": "Dragon Ball: Sparking! ZERO",
+      "precio": 140000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/dragon-ball-sparking-zero.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-007",
+      "nombre": "Assassin's Creed Shadows",
+      "precio": 135000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/assassin-s-creed-shadows.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-008",
+      "nombre": "Kingdom Come: Deliverance II",
+      "precio": 135000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/kingdow-come-deliverance-ii.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-009",
+      "nombre": "Helldivers II",
+      "precio": 130000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/helldivers-ii.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-010",
+      "nombre": "Mafia: The Old Country",
+      "precio": 130000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/mafia-the-old-country.jpg",
+      "destacado": false,
+      "etiqueta": "Estreno",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-011",
+      "nombre": "Metaphor: ReFantazio",
+      "precio": 130000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/metaphor-re-fantazio.jpg",
+      "destacado": false,
+      "etiqueta": "Recomendado",
+      "descripcion": "Ganador Mejor RPG • Físico sellado PS5"
+    },
+    {
+      "id": "CAT-012",
+      "nombre": "Cronos: The New Dawn",
+      "precio": 120000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/cronos-the-new-dawn.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Survival Horror • Físico sellado PS5"
+    },
+    {
+      "id": "CAT-013",
+      "nombre": "Elden Ring: Nightreign",
+      "precio": 120000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/elden-ring-nightreign.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-014",
+      "nombre": "Sonic X Shadow Generations",
+      "precio": 120000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/sonic-shadow-generations.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Day One Edition • Físico sellado PS5"
+    },
+    {
+      "id": "CAT-015",
+      "nombre": "Elden Ring",
+      "precio": 110000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/elden-ring.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-016",
+      "nombre": "Final Fantasy VII Rebirth",
+      "precio": 100000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/final-fantasy-vii-rebirth.jpg",
+      "destacado": false,
+      "etiqueta": "Oferta",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-017",
+      "nombre": "Sonic Racing: CrossWorlds",
+      "precio": 100000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/sonic-racing-cross-worlds.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-018",
+      "nombre": "Dragon Age: The Veilguard",
+      "precio": 90000,
+      "categoria": "Juegos PS5",
+      "imagen": "./catalogo_img/dragon-age-the-veilguard.jpg",
+      "destacado": false,
+      "etiqueta": "Oferta",
+      "descripcion": "Juego físico nuevo sellado para PlayStation 5"
+    },
+    {
+      "id": "CAT-019",
+      "nombre": "Marvel's Avengers Deluxe Edition",
+      "precio": 140000,
+      "categoria": "Juegos PS4",
+      "imagen": "./catalogo_img/marvel-avengers-deluxe-edition.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Físico sellado PS4 (compatible con PS5)"
+    },
+    {
+      "id": "CAT-020",
+      "nombre": "Naruto Shippuden: Ultimate Ninja Storm 4",
+      "precio": 120000,
+      "categoria": "Nintendo Switch",
+      "imagen": "./catalogo_img/naruto-shippuden-storm-4.jpg",
+      "destacado": true,
+      "etiqueta": "Recomendado",
+      "descripcion": "Road to Boruto • Cartucho físico sellado Nintendo Switch"
+    },
+    {
+      "id": "CAT-021",
+      "nombre": "Monitor Xiaomi G27i 27\"",
+      "precio": 550000,
+      "categoria": "Audio & Monitores",
+      "imagen": "./catalogo_img/monitor-xiaomi-g27i.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Monitor Gamer 27\" IPS Full HD • Alta tasa de refresco"
+    },
+    {
+      "id": "CAT-022",
+      "nombre": "Audífonos Razer BlackShark V2 X",
+      "precio": 170000,
+      "categoria": "Audio & Monitores",
+      "imagen": "./catalogo_img/audifonos-razer-blackshark-v2x.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Diadema gamer original Razer • Sonido envolvente 7.1"
+    },
+    {
+      "id": "CAT-023",
+      "nombre": "Cargador Robot UGREEN Uno 65W",
+      "precio": 150000,
+      "categoria": "Cargadores",
+      "imagen": "./catalogo_img/cargadores-robot-ugreen-65w.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Cargador GaN 3 puertos (2x USB-C + USB-A) con pantalla LED"
+    },
+    {
+      "id": "CAT-024",
+      "nombre": "Cargador UGREEN Nexode 65W",
+      "precio": 120000,
+      "categoria": "Cargadores",
+      "imagen": "./catalogo_img/cargadores-ugreen-65w.jpg",
+      "destacado": false,
+      "etiqueta": "Recomendado",
+      "descripcion": "Carga rápida GaN 65W ideal para laptops, celulares y consolas"
+    },
+    {
+      "id": "CAT-025",
+      "nombre": "Cargador UGREEN Nexode 45W",
+      "precio": 110000,
+      "categoria": "Cargadores",
+      "imagen": "./catalogo_img/cargadores-ugreen-45w.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Carga súper rápida GaN 45W compacto original UGREEN"
+    },
+    {
+      "id": "CAT-026",
+      "nombre": "Cargador Robot UGREEN Uno 30W",
+      "precio": 100000,
+      "categoria": "Cargadores",
+      "imagen": "./catalogo_img/cargadores-robot-ugreen-30w.jpg",
+      "destacado": true,
+      "etiqueta": "Top Ventas",
+      "descripcion": "Diseño robot con caritas LED • Carga rápida GaN 30W"
+    },
+    {
+      "id": "CAT-027",
+      "nombre": "Cargador UGREEN 30W",
+      "precio": 50000,
+      "categoria": "Cargadores",
+      "imagen": "./catalogo_img/cargador-ugreen-30w.jpg",
+      "destacado": false,
+      "etiqueta": "Oferta",
+      "descripcion": "Bloque cargador rápido 30W compacto original UGREEN"
+    },
+    {
+      "id": "CAT-028",
+      "nombre": "HUB Multifuncional USB-C 6 en 1",
+      "precio": 88000,
+      "categoria": "Cables & Hubs",
+      "imagen": "./catalogo_img/hub-multifuncional-usb-c-6-en-1.jpg",
+      "destacado": false,
+      "etiqueta": "Recomendado",
+      "descripcion": "Adaptador multipuerto HDMI, USB 3.0 y PD original UGREEN"
+    },
+    {
+      "id": "CAT-029",
+      "nombre": "Cable de Carga USB-C a USB-C 240W",
+      "precio": 80000,
+      "categoria": "Cables & Hubs",
+      "imagen": "./catalogo_img/cable-de-carga-usb-c-a-usb-c-240w.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Ultra potencia 240W trenzado reforzado original UGREEN"
+    },
+    {
+      "id": "CAT-030",
+      "nombre": "Adaptador USB-C a Gigabit Ethernet",
+      "precio": 56000,
+      "categoria": "Cables & Hubs",
+      "imagen": "./catalogo_img/adaptador-usb-c-a-gigabit-ethernet.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Conexión estable de red hasta 1000 Mbps • Original UGREEN"
+    },
+    {
+      "id": "CAT-031",
+      "nombre": "Cable USB-C 100W (Pack x2 Unds)",
+      "precio": 50000,
+      "categoria": "Cables & Hubs",
+      "imagen": "./catalogo_img/cable-usb-c-100w-2-und.jpg",
+      "destacado": false,
+      "etiqueta": "Oferta",
+      "descripcion": "Paquete de 2 cables carga rápida 100W trenzados UGREEN"
+    },
+    {
+      "id": "CAT-032",
+      "nombre": "Cable HDMI Alta Velocidad (2m)",
+      "precio": 45000,
+      "categoria": "Cables & Hubs",
+      "imagen": "./catalogo_img/cable-hdmi-2m.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Cable HDMI 2 metros 4K alta fidelidad original UGREEN"
+    },
+    {
+      "id": "CAT-033",
+      "nombre": "Cable Ethernet UGREEN (1.8m)",
+      "precio": 33000,
+      "categoria": "Cables & Hubs",
+      "imagen": "./catalogo_img/cable-ethernet-ugreen-de-1-8m.jpg",
+      "destacado": false,
+      "etiqueta": "",
+      "descripcion": "Cable de red alta velocidad 1.8m ideal para gaming sin lag"
+    }
+  ]
+}

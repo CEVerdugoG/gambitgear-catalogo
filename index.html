@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Catálogo Oficial | GAMBIT GEAR TECHNOLOGY</title>
+  <meta name="description" content="Catálogo oficial de videojuegos PS5, Nintendo Switch, cargadores UGREEN, periféricos y tecnología gamer. Envíos a toda Colombia • Pago Contra Entrega. Pedidos por WhatsApp 314 288 0570." />
+  <meta property="og:title" content="Catálogo Oficial | GAMBIT GEAR TECHNOLOGY" />
+  <meta property="og:description" content="Envíos a toda Colombia • Pago Contra Entrega • Recibimos todos los medios de pago • Instagram @gambitgearcol" />
+  <meta property="og:image" content="./logo.png" />
+  <meta name="theme-color" content="#090D14" />
+  <link rel="icon" href="./logo.png" type="image/png" />
+  <style>
+    :root {
+      --bg: #090D14;
+      --bg-card: #111827;
+      --bg-card-hover: #172235;
+      --border: #1F2D42;
+      --cyan: #00E5FF;
+      --lime: #39FF14;
+      --amber: #F59E0B;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(0, 229, 255, 0.14), transparent 40%),
+        radial-gradient(circle at 88% 8%, rgba(57, 255, 20, 0.10), transparent 36%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 110px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 14px; }
+
+    /* HERO HEADER */
+    .hero {
+      padding: 20px 0 16px;
+      border-bottom: 1px solid rgba(0, 229, 255, 0.18);
+      background: linear-gradient(180deg, rgba(14, 22, 37, 0.92), rgba(9, 13, 20, 0.85));
+    }
+    .hero-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand-logo {
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
+      object-fit: cover;
+      border: 2px solid rgba(0, 229, 255, 0.55);
+      box-shadow: 0 0 24px rgba(0, 229, 255, 0.28), 0 0 12px rgba(57, 255, 20, 0.16);
+      background: #0B1220;
+    }
+    .brand-title {
+      font-size: clamp(1.3rem, 4vw, 1.9rem);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      background: linear-gradient(90deg, #FFFFFF 0%, #00E5FF 55%, #39FF14 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.15;
+    }
+    .brand-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(57, 255, 20, 0.12);
+      border: 1px solid rgba(57, 255, 20, 0.35);
+      color: #86EFAC;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 10px var(--lime);
+      animation: pulse 1.6s infinite;
+    }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.85); } }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .info-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: rgba(17, 24, 39, 0.9);
+      color: #E2E8F0;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .info-chip:hover { transform: translateY(-1px); border-color: var(--cyan); }
+    .chip-shipping {
+      border-color: rgba(0, 229, 255, 0.4);
+      background: rgba(0, 229, 255, 0.1);
+      color: #A5F3FC;
+    }
+    .chip-ig {
+      border-color: rgba(236, 72, 153, 0.45);
+      background: linear-gradient(135deg, rgba(131, 58, 180, 0.25), rgba(253, 29, 29, 0.2), rgba(252, 176, 69, 0.2));
+      color: #FBCFE8;
+    }
+    .chip-wa {
+      border-color: rgba(34, 197, 94, 0.5);
+      background: rgba(34, 197, 94, 0.16);
+      color: #86EFAC;
+    }
+
+    /* PAYMENTS BANNER */
+    .payments-strip {
+      margin-top: 14px;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(11, 18, 32, 0.95));
+      border: 1px solid rgba(0, 229, 255, 0.22);
+      border-radius: 16px;
+      padding: 12px 14px;
+      text-align: center;
+    }
+    .payments-title {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 10px;
+    }
+    .payments-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 7px;
+    }
+    .pay-badge svg {
+      height: 29px;
+      width: auto;
+      display: block;
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.35));
+    }
+
+    /* STICKY SEARCH & FILTERS */
+    .controls-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(9, 13, 20, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(31, 45, 66, 0.85);
+      padding: 12px 0 10px;
+      margin-top: 14px;
+    }
+    .search-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .search-box {
+      position: relative;
+      flex: 1;
+    }
+    .search-box input {
+      width: 100%;
+      background: #111927;
+      border: 1px solid #26354D;
+      border-radius: 12px;
+      color: #FFF;
+      padding: 10px 14px 10px 38px;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .search-box input:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.15);
+    }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+    .sort-select {
+      background: #111927;
+      border: 1px solid #26354D;
+      border-radius: 12px;
+      color: #E2E8F0;
+      padding: 10px 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      outline: none;
+    }
+    .cats-scroll {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-top: 10px;
+      scrollbar-width: none;
+    }
+    .cats-scroll::-webkit-scrollbar { display: none; }
+    .cat-pill {
+      white-space: nowrap;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid #233249;
+      background: #101827;
+      color: #CBD5E1;
+      transition: all 0.15s;
+    }
+    .cat-pill.active {
+      background: linear-gradient(90deg, #00E5FF, #0EA5E9);
+      color: #04101B;
+      border-color: #00E5FF;
+      box-shadow: 0 0 14px rgba(0, 229, 255, 0.32);
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 14px 0 10px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* PRODUCT GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (min-width: 720px) {
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    }
+    @media (min-width: 1060px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(0, 229, 255, 0.48);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45), 0 0 16px rgba(0, 229, 255, 0.12);
+    }
+    .card-img-wrap {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: #080C12;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+      display: block;
+    }
+    .card:hover .card-img-wrap img { transform: scale(1.04); }
+    .tag-badge {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      padding: 4px 8px;
+      border-radius: 8px;
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: rgba(9, 13, 20, 0.85);
+      border: 1px solid rgba(57, 255, 20, 0.55);
+      color: var(--lime);
+      backdrop-filter: blur(4px);
+    }
+    .tag-oferta { border-color: rgba(245, 158, 11, 0.7); color: #FCD34D; }
+    .tag-estreno { border-color: rgba(0, 229, 255, 0.7); color: var(--cyan); }
+    .zoom-hint {
+      position: absolute;
+      bottom: 7px;
+      right: 7px;
+      background: rgba(9, 13, 20, 0.75);
+      color: #CBD5E1;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 8px;
+      padding: 3px 7px;
+      font-size: 0.65rem;
+      font-weight: 700;
+    }
+    .card-body {
+      padding: 11px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 6px;
+    }
+    .card-cat {
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--cyan);
+    }
+    .card-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #FFF;
+      line-height: 1.25;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-desc {
+      font-size: 0.71rem;
+      color: var(--muted);
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-price-row {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .card-price {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--lime);
+      letter-spacing: 0.01em;
+    }
+    .stock-dot {
+      font-size: 0.66rem;
+      font-weight: 700;
+      color: #86EFAC;
+    }
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 6px;
+      margin-top: 4px;
+    }
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: linear-gradient(135deg, #22C55E, #16A34A);
+      color: #031509;
+      font-weight: 800;
+      font-size: 0.76rem;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: none;
+      transition: filter 0.15s;
+    }
+    .btn-wa:hover { filter: brightness(1.1); }
+    .btn-cart {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      background: rgba(0, 229, 255, 0.12);
+      color: var(--cyan);
+      border: 1px solid rgba(0, 229, 255, 0.4);
+      font-weight: 800;
+      font-size: 0.75rem;
+      padding: 8px 10px;
+      border-radius: 10px;
+      transition: all 0.15s;
+    }
+    .btn-cart.in-cart {
+      background: rgba(57, 255, 20, 0.18);
+      color: var(--lime);
+      border-color: rgba(57, 255, 20, 0.55);
+    }
+
+    /* FLOATING CART BAR */
+    .cart-bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 14px;
+      max-width: 680px;
+      margin: 0 auto;
+      z-index: 45;
+      background: linear-gradient(135deg, #0D1B2A, #112436);
+      border: 1.5px solid rgba(57, 255, 20, 0.65);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7), 0 0 22px rgba(57, 255, 20, 0.22);
+      border-radius: 16px;
+      padding: 12px 16px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .cart-bar.show { display: flex; }
+    .cart-bar-btn {
+      background: var(--lime);
+      color: #031509;
+      border: none;
+      border-radius: 11px;
+      padding: 9px 14px;
+      font-weight: 900;
+      font-size: 0.8rem;
+      white-space: nowrap;
+    }
+
+    /* MODALS (LIGHTBOX & CART DRAWER) */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 7, 13, 0.86);
+      backdrop-filter: blur(8px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .overlay.open { display: flex; }
+    .modal-box {
+      background: #101826;
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      border-radius: 20px;
+      max-width: 520px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 18px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+    }
+    .lightbox-img {
+      width: 100%;
+      max-height: 60vh;
+      object-fit: contain;
+      border-radius: 14px;
+      background: #06090F;
+    }
+    .cart-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #0A101B;
+      border: 1px solid #1E2D44;
+      border-radius: 12px;
+      padding: 9px;
+    }
+    .cart-item img {
+      width: 52px;
+      height: 52px;
+      border-radius: 9px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .qty-ctrl {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #131E30;
+      border: 1px solid #263650;
+      border-radius: 9px;
+      padding: 3px 8px;
+    }
+    .qty-ctrl button {
+      background: none;
+      border: none;
+      color: var(--cyan);
+      font-weight: 900;
+      font-size: 1rem;
+      padding: 0 3px;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding: 22px 14px;
+      border-top: 1px solid #1B283C;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.76rem;
+      line-height: 1.6;
+    }
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 46px 16px;
+      color: var(--muted);
+      background: rgba(17, 24, 39, 0.7);
+      border: 1px dashed #2A3B54;
+      border-radius: 16px;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="brand-row">
+        <img src="./logo.png" alt="GAMBIT GEAR TECHNOLOGY" class="brand-logo" onerror="this.style.display='none'" />
+        <div style="text-align:left;">
+          <h1 class="brand-title" id="storeTitle">GAMBIT GEAR TECHNOLOGY</h1>
+          <p class="brand-sub" id="storeSub">Videojuegos, Periféricos Gamer &amp; Tecnología Original</p>
+          <div style="margin-top:6px;">
+            <span class="live-pill"><span class="live-dot"></span> Catálogo Actualizado &bull; Stock Disponible</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-badges">
+        <span class="info-chip chip-shipping">🚚 <span id="shippingTag">Envíos a toda Colombia • Pago Contra Entrega</span></span>
+        <a id="igLink" href="https://instagram.com/gambitgearcol" target="_blank" rel="noopener noreferrer" class="info-chip chip-ig">
+          📸 Instagram: <strong id="igHandle">@gambitgearcol</strong>
+        </a>
+        <a id="waTopLink" href="https://wa.me/573142880570?text=%C2%A1Hola%20Gambit%20Gear!%20%F0%9F%8E%AE%20Quiero%20hacer%20una%20consulta%20sobre%20su%20cat%C3%A1logo." target="_blank" rel="noopener noreferrer" class="info-chip chip-wa">
+          💬 WhatsApp: <strong id="waDisplay">314 288 0570</strong>
+        </a>
+      </div>
+
+      <div class="payments-strip" style="width:100%;">
+        <div class="payments-title">💳 <span id="paymentsTag">Recibimos todos los medios de pago</span></div>
+        <div class="payments-grid">
+          <div class="pay-badge" title="Nequi"><svg viewBox="0 0 112 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nequi">
+      <rect width="112" height="36" rx="8" fill="#200020"/>
+      <rect x="0.75" y="0.75" width="110.5" height="34.5" rx="7.25" fill="none" stroke="#DA0081" stroke-opacity="0.75" stroke-width="1.5"/>
+      <rect x="13" y="10" width="7" height="7" rx="1.5" fill="#DA0081"/>
+      <rect x="18" y="19" width="6" height="6" rx="1.5" fill="#FF3DA5"/>
+      <text x="31" y="23.5" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="800" font-size="16" letter-spacing="0.4">NEQUI</text>
+    </svg></div>
+          <div class="pay-badge" title="Daviplata"><svg viewBox="0 0 124 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Daviplata">
+      <rect width="124" height="36" rx="8" fill="#24080A"/>
+      <rect x="0.75" y="0.75" width="122.5" height="34.5" rx="7.25" fill="none" stroke="#ED1C24" stroke-opacity="0.75" stroke-width="1.5"/>
+      <circle cx="19" cy="18" r="8" fill="#ED1C24"/>
+      <path d="M16 14h3.2c2.5 0 4 1.5 4 4s-1.5 4-4 4H16v-8zm2.2 1.8v4.4h1c1.2 0 1.9-.8 1.9-2.2s-.7-2.2-1.9-2.2h-1z" fill="#FFFFFF"/>
+      <text x="32" y="22.5" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="800" font-size="13.5" letter-spacing="0.2">DaviPlata</text>
+    </svg></div>
+          <div class="pay-badge" title="Bancolombia"><svg viewBox="0 0 138 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bancolombia">
+      <rect width="138" height="36" rx="8" fill="#131A26"/>
+      <rect x="0.75" y="0.75" width="136.5" height="34.5" rx="7.25" fill="none" stroke="#FDDA24" stroke-opacity="0.65" stroke-width="1.5"/>
+      <path d="M12 13.5c4-2 8.5-2 12.5 0" stroke="#FDDA24" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <path d="M11 18.2c4.5-2 9.5-2 14 0" stroke="#0052B4" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <path d="M12.5 23c3.8-1.8 8-1.8 11.8 0" stroke="#EF3340" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <text x="31" y="22.5" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="800" font-size="13" letter-spacing="0.1">Bancolombia</text>
+    </svg></div>
+          <div class="pay-badge" title="VISA"><svg viewBox="0 0 96 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Visa">
+      <rect width="96" height="36" rx="8" fill="#111C4E"/>
+      <rect x="0.75" y="0.75" width="94.5" height="34.5" rx="7.25" fill="none" stroke="#60A5FA" stroke-opacity="0.65" stroke-width="1.5"/>
+      <path d="M14 11h10l-1.5 3H14z" fill="#F7B600"/>
+      <text x="48" y="24.5" text-anchor="middle" fill="#FFFFFF" font-family="Georgia,serif" font-style="italic" font-weight="900" font-size="19" letter-spacing="1.2">VISA</text>
+    </svg></div>
+          <div class="pay-badge" title="Mastercard"><svg viewBox="0 0 132 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mastercard">
+      <rect width="132" height="36" rx="8" fill="#171720"/>
+      <rect x="0.75" y="0.75" width="130.5" height="34.5" rx="7.25" fill="none" stroke="#F79E1B" stroke-opacity="0.65" stroke-width="1.5"/>
+      <circle cx="20" cy="18" r="8.5" fill="#EB001B"/>
+      <circle cx="30" cy="18" r="8.5" fill="#F79E1B" fill-opacity="0.9"/>
+      <text x="44" y="22" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="700" font-size="12.5" letter-spacing="0.1">mastercard</text>
+    </svg></div>
+          <div class="pay-badge" title="PSE"><svg viewBox="0 0 88 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PSE">
+      <rect width="88" height="36" rx="8" fill="#0B2240"/>
+      <rect x="0.75" y="0.75" width="86.5" height="34.5" rx="7.25" fill="none" stroke="#00A8E8" stroke-opacity="0.7" stroke-width="1.5"/>
+      <circle cx="21" cy="18" r="8.5" fill="#00A8E8" fill-opacity="0.2" stroke="#00A8E8" stroke-width="1.5"/>
+      <path d="M18 18h6M21 15l3 3-3 3" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="36" y="23.5" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="900" font-size="15.5" letter-spacing="0.8">PSE</text>
+    </svg></div>
+          <div class="pay-badge" title="Contra Entrega"><svg viewBox="0 0 144 36" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pago Contra Entrega">
+      <rect width="144" height="36" rx="8" fill="#0B2114"/>
+      <rect x="0.75" y="0.75" width="142.5" height="34.5" rx="7.25" fill="none" stroke="#39FF14" stroke-opacity="0.65" stroke-width="1.5"/>
+      <circle cx="18" cy="18" r="7.5" fill="#39FF14" fill-opacity="0.2" stroke="#39FF14" stroke-width="1.4"/>
+      <path d="M14.8 18.2l2.1 2.1 4.2-4.4" stroke="#39FF14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="31" y="22" fill="#E2FCE0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="800" font-size="12" letter-spacing="0.2">CONTRA ENTREGA</text>
+    </svg></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="controls-wrap">
+    <div class="container">
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Buscar juego PS5, Switch, UGREEN, Razer, monitor..." autocomplete="off" />
+        </div>
+        <select id="sortSelect" class="sort-select" aria-label="Ordenar productos">
+          <option value="featured">Destacados</option>
+          <option value="price-asc">Menor precio</option>
+          <option value="price-desc">Mayor precio</option>
+          <option value="name-asc">A - Z</option>
+        </select>
+      </div>
+      <div class="cats-scroll" id="catsBar"></div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="results-meta">
+      <span id="resultsCount">Cargando catálogo...</span>
+      <span style="color:#00E5FF;font-weight:700;">Toca cualquier foto para ampliar</span>
+    </div>
+    <div class="grid" id="productGrid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong style="color:#FFF;">GAMBIT GEAR TECHNOLOGY</strong> &bull; Envíos a toda Colombia • Pago Contra Entrega</p>
+      <p>WhatsApp: <a href="https://wa.me/573142880570" style="color:#39FF14;font-weight:700;">314 288 0570</a> &bull; Instagram: <a href="https://instagram.com/gambitgearcol" target="_blank" style="color:#00E5FF;font-weight:700;">@gambitgearcol</a></p>
+      <p id="updatedInfo" style="margin-top:4px;font-size:0.7rem;color:#64748B;"></p>
+    </div>
+  </footer>
+
+  <!-- Floating Multi-Product Inquiry Cart Bar -->
+  <div class="cart-bar" id="cartBar">
+    <div>
+      <div style="font-size:0.72rem;color:#94A3B8;font-weight:700;" id="cartCountLabel">0 productos en tu lista</div>
+      <div style="font-size:1.05rem;font-weight:900;color:#39FF14;" id="cartTotalLabel">$0</div>
+    </div>
+    <button class="cart-bar-btn" id="openCartBtn">🛒 Ver Lista y Pedir →</button>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="overlay" id="lightboxOverlay">
+    <div class="modal-box" style="max-width:560px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <span id="lbCat" style="font-size:0.72rem;font-weight:800;color:#00E5FF;text-transform:uppercase;"></span>
+        <button id="closeLbBtn" style="background:#1E293B;border:none;color:#FFF;border-radius:8px;padding:5px 10px;font-weight:800;">✕ Cerrar</button>
+      </div>
+      <img id="lbImg" class="lightbox-img" src="" alt="" />
+      <h2 id="lbTitle" style="font-size:1.15rem;font-weight:900;margin-top:12px;"></h2>
+      <p id="lbDesc" style="font-size:0.82rem;color:#94A3B8;margin-top:4px;"></p>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:14px;gap:10px;flex-wrap:wrap;">
+        <div id="lbPrice" style="font-size:1.45rem;font-weight:900;color:#39FF14;"></div>
+        <div style="display:flex;gap:8px;">
+          <button id="lbCartBtn" class="btn-cart" style="padding:10px 14px;font-size:0.82rem;">+ Agregar a lista</button>
+          <a id="lbWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-wa" style="padding:10px 16px;font-size:0.84rem;">💬 Pedir por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer Modal -->
+  <div class="overlay" id="cartOverlay">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1F2D42;padding-bottom:10px;margin-bottom:12px;">
+        <div>
+          <h2 style="font-size:1.05rem;font-weight:900;">🛒 Tu Lista de Consulta</h2>
+          <p style="font-size:0.74rem;color:#94A3B8;">Envía todos tus productos en un solo mensaje por WhatsApp</p>
+        </div>
+        <button id="closeCartBtn" style="background:#1E293B;border:none;color:#FFF;border-radius:8px;padding:5px 10px;font-weight:800;">✕</button>
+      </div>
+      <div id="cartItemsList" style="display:flex;flex-direction:column;gap:8px;max-height:46vh;overflow-y:auto;"></div>
+      <div style="border-top:1px solid #1F2D42;margin-top:14px;padding-top:12px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <span style="font-size:0.85rem;color:#CBD5E1;font-weight:700;">Total estimado:</span>
+          <span id="cartModalTotal" style="font-size:1.3rem;font-weight:900;color:#39FF14;">$0</span>
+        </div>
+        <div style="display:flex;gap:8px;">
+          <button id="clearCartBtn" style="background:#1E293B;color:#FDA4AF;border:1px solid rgba(244,63,94,0.35);border-radius:11px;padding:10px 12px;font-weight:800;font-size:0.78rem;">Vaciar</button>
+          <a id="sendCartWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-wa" style="flex:1;padding:11px;font-size:0.88rem;">💬 Enviar Pedido por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.__GAMBIT_INLINE_CATALOG__ = null;
+
+    const fmtCOP = (n) => new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(Number(n) || 0);
+
+    let CATALOG_CONFIG = {
+      storeName: "GAMBIT GEAR TECHNOLOGY",
+      whatsappNumber: "573142880570",
+      whatsappDisplay: "314 288 0570",
+      instagramHandle: "@gambitgearcol",
+      instagramUrl: "https://instagram.com/gambitgearcol",
+      shippingTagline: "Envíos a toda Colombia • Pago Contra Entrega",
+      paymentsTagline: "Recibimos todos los medios de pago"
+    };
+    let PRODUCTS = [];
+    let selectedCat = 'Todos';
+    let searchQuery = '';
+    let sortMode = 'featured';
+    let cart = [];
+    let currentLightboxProduct = null;
+
+    function waSingleLink(p) {
+      const msg = '¡Hola Gambit Gear! 🎮 Vi en su catálogo disponible el producto:\n\n• *' + p.nombre + '* (' + p.categoria + ')\n• Precio: *' + fmtCOP(p.precio) + '*\n\n¿Sigue disponible para entrega o envío?';
+      return 'https://wa.me/' + CATALOG_CONFIG.whatsappNumber + '?text=' + encodeURIComponent(msg);
+    }
+
+    function waCartLink() {
+      const lines = cart.map(i => '• ' + i.qty + 'x *' + i.nombre + '* (' + fmtCOP(i.precio) + ' c/u) = ' + fmtCOP(i.precio * i.qty));
+      const total = cart.reduce((s, i) => s + i.precio * i.qty, 0);
+      const msg = '¡Hola Gambit Gear! 🎮 Vi su catálogo web y me interesan estos productos:\n\n' + lines.join('\n') + '\n\n💰 *Total estimado: ' + fmtCOP(total) + '*\n\n¿Los tienes disponibles para entrega o envío?';
+      return 'https://wa.me/' + CATALOG_CONFIG.whatsappNumber + '?text=' + encodeURIComponent(msg);
+    }
+
+    function toggleCart(productId) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+      const idx = cart.findIndex(c => c.id === productId);
+      if (idx >= 0) {
+        cart.splice(idx, 1);
+      } else {
+        cart.push({ ...prod, qty: 1 });
+      }
+      renderGrid();
+      renderCartUI();
+      if (currentLightboxProduct && currentLightboxProduct.id === productId) {
+        updateLightboxCartBtn(productId);
+      }
+    }
+
+    function updateCartQty(productId, delta) {
+      const item = cart.find(c => c.id === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(c => c.id !== productId);
+      }
+      renderGrid();
+      renderCartUI();
+    }
+
+    function renderCartUI() {
+      const totalItems = cart.reduce((s, i) => s + i.qty, 0);
+      const totalPrice = cart.reduce((s, i) => s + i.precio * i.qty, 0);
+      const bar = document.getElementById('cartBar');
+      if (totalItems > 0) {
+        bar.classList.add('show');
+        document.getElementById('cartCountLabel').textContent = totalItems + (totalItems === 1 ? ' producto seleccionado' : ' productos seleccionados');
+        document.getElementById('cartTotalLabel').textContent = fmtCOP(totalPrice);
+      } else {
+        bar.classList.remove('show');
+        document.getElementById('cartOverlay').classList.remove('open');
+      }
+
+      const listEl = document.getElementById('cartItemsList');
+      listEl.innerHTML = cart.map(item => `
+        <div class="cart-item">
+          <img src="${item.imagen}" alt="" />
+          <div style="flex:1;min-width:0;">
+            <div style="font-size:0.82rem;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${item.nombre}</div>
+            <div style="font-size:0.76rem;color:#39FF14;font-weight:800;">${fmtCOP(item.precio * item.qty)}</div>
+          </div>
+          <div class="qty-ctrl">
+            <button onclick="updateCartQty('${item.id}', -1)">−</button>
+            <span style="font-size:0.82rem;font-weight:800;">${item.qty}</span>
+            <button onclick="updateCartQty('${item.id}', 1)">+</button>
+          </div>
+        </div>
+      `).join('');
+      document.getElementById('cartModalTotal').textContent = fmtCOP(totalPrice);
+      document.getElementById('sendCartWaBtn').href = waCartLink();
+    }
+
+    function updateLightboxCartBtn(productId) {
+      const inCart = cart.some(c => c.id === productId);
+      const btn = document.getElementById('lbCartBtn');
+      btn.textContent = inCart ? '✓ En tu lista' : '+ Agregar a lista';
+      btn.className = inCart ? 'btn-cart in-cart' : 'btn-cart';
+    }
+
+    function openLightbox(productId) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      currentLightboxProduct = p;
+      document.getElementById('lbCat').textContent = p.categoria;
+      document.getElementById('lbImg').src = p.imagen;
+      document.getElementById('lbImg').alt = p.nombre;
+      document.getElementById('lbTitle').textContent = p.nombre;
+      document.getElementById('lbDesc').textContent = p.descripcion || 'Producto nuevo original garantizado por Gambit Gear.';
+      document.getElementById('lbPrice').textContent = fmtCOP(p.precio);
+      document.getElementById('lbWaBtn').href = waSingleLink(p);
+      updateLightboxCartBtn(p.id);
+      document.getElementById('lightboxOverlay').classList.add('open');
+    }
+
+    function renderCategories() {
+      const counts = { Todos: PRODUCTS.length };
+      PRODUCTS.forEach(p => { counts[p.categoria] = (counts[p.categoria] || 0) + 1; });
+      const cats = ['Todos', ...Object.keys(counts).filter(k => k !== 'Todos')];
+      document.getElementById('catsBar').innerHTML = cats.map(c => `
+        <button class="cat-pill ${selectedCat === c ? 'active' : ''}" onclick="selectCategory('${c.replace(/'/g, "\\'")}')">
+          ${c} (${counts[c] || 0})
+        </button>
+      `).join('');
+    }
+
+    function selectCategory(cat) {
+      selectedCat = cat;
+      renderCategories();
+      renderGrid();
+    }
+
+    function renderGrid() {
+      const q = searchQuery.trim().toLowerCase();
+      let list = PRODUCTS.filter(p => {
+        if (selectedCat !== 'Todos' && p.categoria !== selectedCat) return false;
+        if (q && !(p.nombre.toLowerCase().includes(q) || p.categoria.toLowerCase().includes(q) || (p.descripcion || '').toLowerCase().includes(q))) return false;
+        return true;
+      });
+
+      if (sortMode === 'price-asc') list.sort((a, b) => a.precio - b.precio);
+      else if (sortMode === 'price-desc') list.sort((a, b) => b.precio - a.precio);
+      else if (sortMode === 'name-asc') list.sort((a, b) => a.nombre.localeCompare(b.nombre));
+      else list.sort((a, b) => (b.destacado ? 1 : 0) - (a.destacado ? 1 : 0));
+
+      document.getElementById('resultsCount').textContent = 'Mostrando ' + list.length + ' de ' + PRODUCTS.length + ' productos disponibles';
+
+      const grid = document.getElementById('productGrid');
+      if (list.length === 0) {
+        grid.innerHTML = '<div class="empty-state">No encontramos productos con esa búsqueda. Prueba otra palabra o categoría.</div>';
+        return;
+      }
+
+      grid.innerHTML = list.map(p => {
+        const inCart = cart.some(c => c.id === p.id);
+        const tagClass = p.etiqueta === 'Oferta' ? 'tag-badge tag-oferta' : (p.etiqueta === 'Estreno' ? 'tag-badge tag-estreno' : 'tag-badge');
+        return `
+          <article class="card">
+            <div class="card-img-wrap" onclick="openLightbox('${p.id}')">
+              <img src="${p.imagen}" alt="${p.nombre.replace(/"/g, '&quot;')}" loading="lazy" />
+              ${p.etiqueta ? `<span class="${tagClass}">${p.etiqueta}</span>` : ''}
+              <span class="zoom-hint">🔍 Ver</span>
+            </div>
+            <div class="card-body">
+              <span class="card-cat">${p.categoria}</span>
+              <h3 class="card-title">${p.nombre}</h3>
+              ${p.descripcion ? `<p class="card-desc">${p.descripcion}</p>` : ''}
+              <div class="card-price-row">
+                <span class="card-price">${fmtCOP(p.precio)}</span>
+                <span class="stock-dot">● Disponible</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn-wa" href="${waSingleLink(p)}" target="_blank" rel="noopener noreferrer">💬 Pedir</a>
+                <button class="btn-cart ${inCart ? 'in-cart' : ''}" onclick="toggleCart('${p.id}')" title="Agregar a lista de consulta">
+                  ${inCart ? '✓ Lista' : '+ Lista'}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    async function initCatalog() {
+      let data = window.__GAMBIT_INLINE_CATALOG__;
+      if (!data) {
+        try {
+          const res = await fetch('./catalogo.json?v=' + Date.now());
+          data = await res.json();
+        } catch (e) {
+          document.getElementById('productGrid').innerHTML = '<div class="empty-state">No se pudo cargar el catálogo. Recarga la página.</div>';
+          return;
+        }
+      }
+
+      if (data.config) {
+        CATALOG_CONFIG = { ...CATALOG_CONFIG, ...data.config };
+        document.getElementById('storeTitle').textContent = CATALOG_CONFIG.storeName;
+        if (CATALOG_CONFIG.storeSubtitle) document.getElementById('storeSub').textContent = CATALOG_CONFIG.storeSubtitle;
+        document.getElementById('shippingTag').textContent = CATALOG_CONFIG.shippingTagline;
+        document.getElementById('paymentsTag').textContent = CATALOG_CONFIG.paymentsTagline;
+        document.getElementById('igHandle').textContent = CATALOG_CONFIG.instagramHandle;
+        document.getElementById('igLink').href = CATALOG_CONFIG.instagramUrl;
+        document.getElementById('waDisplay').textContent = CATALOG_CONFIG.whatsappDisplay;
+        document.getElementById('waTopLink').href = 'https://wa.me/' + CATALOG_CONFIG.whatsappNumber + '?text=' + encodeURIComponent('¡Hola Gambit Gear! 🎮 Quiero hacer una consulta sobre su catálogo.');
+        if (CATALOG_CONFIG.updatedAt) {
+          const d = new Date(CATALOG_CONFIG.updatedAt);
+          document.getElementById('updatedInfo').textContent = 'Última actualización: ' + d.toLocaleDateString('es-CO', { year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+        }
+      }
+
+      PRODUCTS = Array.isArray(data.products) ? data.products : [];
+      renderCategories();
+      renderGrid();
+    }
+
+    document.getElementById('searchInput').addEventListener('input', (e) => { searchQuery = e.target.value; renderGrid(); });
+    document.getElementById('sortSelect').addEventListener('change', (e) => { sortMode = e.target.value; renderGrid(); });
+    document.getElementById('closeLbBtn').addEventListener('click', () => document.getElementById('lightboxOverlay').classList.remove('open'));
+    document.getElementById('lightboxOverlay').addEventListener('click', (e) => { if (e.target.id === 'lightboxOverlay') e.target.classList.remove('open'); });
+    document.getElementById('lbCartBtn').addEventListener('click', () => { if (currentLightboxProduct) toggleCart(currentLightboxProduct.id); });
+    document.getElementById('openCartBtn').addEventListener('click', () => document.getElementById('cartOverlay').classList.add('open'));
+    document.getElementById('closeCartBtn').addEventListener('click', () => document.getElementById('cartOverlay').classList.remove('open'));
+    document.getElementById('cartOverlay').addEventListener('click', (e) => { if (e.target.id === 'cartOverlay') e.target.classList.remove('open'); });
+    document.getElementById('clearCartBtn').addEventListener('click', () => { cart = []; renderGrid(); renderCartUI(); });
+
+    initCatalog();
+  </script>
+</body>
+</html>
